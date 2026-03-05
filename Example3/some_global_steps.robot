@@ -1,7 +1,7 @@
 *** Settings ***
 
-Resource    ../../UMS/ums_global_page/ums_global_elements.robot
-Resource    ../../UMS/manage_ums_setup.robot
+Resource    ../../Some/Some_global_page/Some_global_elements.robot
+Resource    ../../Some/manage_Some_setup.robot
 
 *** Keywords ***
 Translate page to ${language}
